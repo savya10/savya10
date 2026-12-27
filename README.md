@@ -4,7 +4,7 @@ I build machine-learning models for **materials discovery**, especially predicti
 I've just finished a PhD in Computational Materials Science at **UCL × A\*STAR Singapore**, and I'm open to research scientist / ML roles from October 2026.
 
 **Currently**
-- 🧪 Equivariant, charge-aware GNNs for defect thermodynamics and high-throughput dopability screening ([defect-graph-regression](https://github.com/savya10/defect-graph-regression))
+- 🧪 Equivariant, charge-aware GNNs for defect thermodynamics and high-throughput dopability screening ([defectgraph](https://github.com/savya10/defect-graph-regression))
 - 🗄️ vasp2db + autotraj, a hybrid-DFT → MongoDB pipeline behind a large public defects database
 
 **Previously**
